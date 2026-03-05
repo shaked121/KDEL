@@ -1,0 +1,1 @@
+parses a FASTA file to identify and count protein sequences containing the KDEL endoplasmic reticulum retention motif.
